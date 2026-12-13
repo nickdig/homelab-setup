@@ -117,6 +117,10 @@ Then change `server: https://127.0.0.1:6443` to match your master IP: `server: h
 
 See the commands [here](https://technotim.live/posts/k3s-etcd-ansible/#testing-your-cluster).
 
+### ☁️ Nextcloud
+
+Install Nextcloud on a local k3s cluster with the steps in [`nextcloud/README.md`](nextcloud/README.md).
+
 ### Troubleshooting
 
 Be sure to see [this post](https://github.com/techno-tim/k3s-ansible/discussions/20) on how to troubleshoot common problems
